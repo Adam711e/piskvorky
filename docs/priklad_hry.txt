@@ -1,0 +1,435 @@
+Piškvorky
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3                    
+ 4                    
+ 5                    
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Zadej tah ve formě "řádek sloupec": 5 5
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3                    
+ 4                    
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3         O          
+ 4                    
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [3, 4] (čas: 0.10s)
+Zadej tah ve formě "řádek sloupec": 4 6
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3         O          
+ 4             X      
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3         O          
+ 4       O     X      
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [4, 3] (čas: 0.30s)
+Zadej tah ve formě "řádek sloupec": 3 7
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                    
+ 3         O     X    
+ 4       O     X      
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2                 O  
+ 3         O     X    
+ 4       O     X      
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [2, 8] (čas: 0.80s)
+Zadej tah ve formě "řádek sloupec": 2 7
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2               X O  
+ 3         O     X    
+ 4       O     X      
+ 5           X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2               X O  
+ 3         O     X    
+ 4       O     X      
+ 5     O     X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [5, 2] (čas: 1.57s)
+Zadej tah ve formě "řádek sloupec": 2 5
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O     X      
+ 5     O     X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O     X O    
+ 5     O     X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [4, 7] (čas: 4.22s)
+Zadej tah ve formě "řádek sloupec": 4 5
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O     X        
+ 6                    
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O     X        
+ 6   O                
+ 7                    
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [6, 1] (čas: 2.74s)
+Zadej tah ve formě "řádek sloupec": 7 0
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O     X        
+ 6   O                
+ 7 X                  
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O     X        
+ 6   O       O        
+ 7 X                  
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [6, 5] (čas: 2.30s)
+Zadej tah ve formě "řádek sloupec": 5 6
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O     X X      
+ 6   O       O        
+ 7 X                  
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O        
+ 7 X                  
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [5, 4] (čas: 1.48s)
+Zadej tah ve formě "řádek sloupec": 7 6
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3         O     X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O        
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2           X   X O  
+ 3     O   O     X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O        
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [3, 2] (čas: 6.67s)
+Zadej tah ve formě "řádek sloupec": 2 1
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2   X       X   X O  
+ 3     O   O     X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O        
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2   X       X   X O  
+ 3     O   O     X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [6, 6] (čas: 4.81s)
+Zadej tah ve formě "řádek sloupec": 3 5
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1                    
+ 2   X       X   X O  
+ 3     O   O X   X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X       X   X O  
+ 3     O   O X   X    
+ 4       O   X X O    
+ 5     O   O X X      
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [1, 5] (čas: 3.26s)
+Zadej tah ve formě "řádek sloupec": 5 7
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X       X   X O  
+ 3     O   O X   X    
+ 4       O   X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X     O X   X O  
+ 3     O   O X   X    
+ 4       O   X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [2, 4] (čas: 7.33s)
+Zadej tah ve formě "řádek sloupec": 4 4
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X     O X   X O  
+ 3     O   O X   X    
+ 4       O X X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X     O X   X O  
+ 3     O   O X   X    
+ 4     O O X X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [4, 2] (čas: 7.19s)
+Zadej tah ve formě "řádek sloupec": 3 3
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X     O X   X O  
+ 3     O X O X   X    
+ 4     O O X X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1           O        
+ 2   X O   O X   X O  
+ 3     O X O X   X    
+ 4     O O X X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [2, 2] (čas: 2.55s)
+Zadej tah ve formě "řádek sloupec": 1 2
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1     X     O        
+ 2   X O   O X   X O  
+ 3     O X O X   X    
+ 4     O O X X X O    
+ 5     O   O X X X    
+ 6   O       O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+
+   0 1 2 3 4 5 6 7 8 9
+ 0                    
+ 1     X     O        
+ 2   X O   O X   X O  
+ 3     O X O X   X    
+ 4     O O X X X O    
+ 5     O   O X X X    
+ 6   O O     O O      
+ 7 X           X      
+ 8                    
+ 9                    
+-------------------------
+Počítač táhl na [6, 2] (čas: 0.86s)
+Počítač vyhrál!
